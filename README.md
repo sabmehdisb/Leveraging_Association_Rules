@@ -6,7 +6,7 @@
 
 This archive contains the following resources:
 
-- **`sources`**: The source code is built on the basis of a GIT clone of https://github.com/crillab/pyxai
+- **`sources`**: The source code is built on the basis of a Git clone of https://github.com/crillab/pyxai
   - `sources/pyxai/pyxai/examples/RF/`: This directory contains the code related to the experiments described in the paper. The main files to be executed are `run_all_associationrules_DT`, `run_all_associationrules_RF`, `run_all_classement_DT`, and `run_all_classement_RF`.
 
 - **`dataset`**: The datasets converted and used in our experiments.
