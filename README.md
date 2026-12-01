@@ -107,3 +107,22 @@ This archive contains the following resources:
   ```bash
   python3 run_all_classement_RF.py
   ```
+
+---
+
+## Citation
+
+If you use this code, please cite our paper:
+
+> Gilles Audemard, Sylvie Coste-Marquis, Pierre Marquis, Mehdi Sabiri and Nicolas Szczepanski. *Leveraging Association Rules for Better Predictions and Better Explanations*. arXiv preprint arXiv:2510.18628, 2025. [doi:10.48550/arXiv.2510.18628](https://doi.org/10.48550/arXiv.2510.18628)
+
+```bibtex
+@misc{AudemardCMSS25,
+  author        = {Gilles Audemard and Sylvie Coste{-}Marquis and Pierre Marquis and Mehdi Sabiri and Nicolas Szczepanski},
+  title         = {Leveraging Association Rules for Better Predictions and Better Explanations},
+  year          = {2025},
+  eprint        = {2510.18628},
+  archivePrefix = {arXiv},
+  doi           = {10.48550/arXiv.2510.18628}
+}
+```
